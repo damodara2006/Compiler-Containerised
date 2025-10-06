@@ -1,6 +1,10 @@
 # Compiler Web Application
+<img width="1871" height="1086" alt="image" src="https://github.com/user-attachments/assets/865b2ac0-fbc8-46b7-8058-4fedf6fb96c0" />
 
 This project is a full-stack web application that provides an interactive interface for compiling and running code through a custom backend service. It consists of a frontend built with modern web technologies and a backend that handles code execution.
+
+*This is the same project what i made in [PDP-Compiler](https://github.com/damodara2006/PDP-Compiler) but there i deployed my app using **EC2**, but here i made a single docker image that holds both the frontend and backend,
+This project enhances my learning towards **Devops** journey as well as **MERN Stack***
 
 Both the frontend and backend are packaged into a single Docker image for ease of deployment.
 
@@ -54,14 +58,20 @@ To run the services manually (for development or debugging):
    ```
 
 2. Start the frontend:
+   <img width="1690" height="477" alt="Screenshot from 2025-10-07 00-07-02" src="https://github.com/user-attachments/assets/3dd1ed55-01c3-411b-be25-a717c35fb932" />
+
 
    ```bash
    cd /home/ubuntu/frontend
    npm run dev -- --host 0.0.0.0
    ```
 
-3. Start the backend:
+4. Start the backend:
 
+
+   <img width="541" height="356" alt="image" src="https://github.com/user-attachments/assets/69e55f80-61d0-489e-af82-75712e95bb3a" />
+
+   
    ```bash
    cd /home/ubuntu/backend
    npm run dev
